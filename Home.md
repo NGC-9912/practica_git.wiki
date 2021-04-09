@@ -1,6 +1,11 @@
 REPORTE PRACTICA 1
-> **Nataly Gómez Carrillo**
-> Comenzamos creando un repositorio desde la página de GitHub (también puede se puede hacer desde la terminal), y copiamos la URL del repositorio, posteriormente seguimos los siguientes pasos:
+
+***
+
+ **Nataly Gómez Carrillo**
+
+***
+ Comenzamos creando un repositorio desde la página de GitHub (también puede se puede hacer desde la terminal), y copiamos la URL del repositorio, posteriormente seguimos los siguientes pasos:
 1. Crear un directorio, aquí es donde se guardaran los archivos.
 2. Se hizo un clon del repositorio usando "**git clone URL**"
 3. Hicimos un txt (ahora tenemos dos archivos guardados)
